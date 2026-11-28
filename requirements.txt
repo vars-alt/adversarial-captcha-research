@@ -1,0 +1,6 @@
+# Analysis record notebooks are not designed as fully executable pipelines.
+numpy
+pandas
+matplotlib
+Pillow
+scipy
